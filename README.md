@@ -55,7 +55,7 @@ Tenho interesse especial em construir produtos confiáveis e sustentáveis, apri
 
 ## Featured Projects | Projetos em Destaque
 
-### [DevRadar — Web Application](https://github.com/Jyagami99/DevRadar) · [Spring Boot API](https://github.com/Jyagami99/DevRadarApi)
+### [DevRadar — Web Application](https://github.com/Jyagami99/Devradar-frontend) · [Spring Boot API](https://github.com/Jyagami99/Devradar-API)
 
 A developer discovery platform concept: search for developers by technology and geographic proximity, with an interactive map.
 
