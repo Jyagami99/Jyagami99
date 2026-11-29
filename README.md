@@ -1,78 +1,81 @@
-<h1 align="center"><b>Olá, Você </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+# Olá! Eu sou João Marcelo
+
+**Engenheiro de Software | Desenvolvedor Full Stack**
+
+Sou graduado em **Análise e Desenvolvimento de Sistemas pelo IFSP** e atuo com desenvolvimento de aplicações web e mobile. Tenho experiência com construção de interfaces, integração de APIs e desenvolvimento backend, trabalhando principalmente com TypeScript, Angular, React, Node.js e .NET.
+
+Tenho interesse em arquitetura de software, engenharia de dados, ciência de dados e na construção de soluções bem estruturadas, escaláveis e fáceis de manter.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joao-marcelo-castro/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jyagami99)
+
+---
+
+## Tecnologias
+
+**Linguagens**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C%23](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+
+**Frontend e mobile**
+
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=flat-square&logo=ionic&logoColor=white)
+
+**Backend e dados**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+**Ferramentas e qualidade**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white)
+
+---
+
+## Projetos em destaque
+
+### [DevRadar — Frontend](https://github.com/Jyagami99/DevRadar)
+Plataforma para encontrar desenvolvedores por tecnologia e proximidade geográfica, com visualização dos resultados em mapa.
+
+**Tecnologias:** Next.js, React, TypeScript, NextAuth, Leaflet e Zod.
+
+### [DevRadar — API](https://github.com/Jyagami99/DevRadarApi)
+API REST responsável pelas operações de backend do DevRadar, organizada em camadas de controller, service, repository e model.
+
+**Tecnologias:** Java 21, Spring Boot, Spring Data JPA, H2, MySQL, Maven e WireMock.
+
+### [PersonalTasks](https://github.com/Jyagami99/PersonalTasks)
+Aplicativo Android para organização de tarefas pessoais, com criação, edição, consulta e exclusão de atividades.
+
+**Tecnologias:** Kotlin, Android SDK, Room, Firebase Authentication e Cloud Firestore.
+
+---
+
+## Estatísticas do GitHub
+
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3500&pause=1000&center=true&vCenter=true&width=435&lines=Bem+vindo+ao+meu+GitHub;Pegue+um+caf%C3%A9+e+sinta-se+em+casa" alt="Typing SVG" /></a>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Jyagami99&show_icons=true&hide_border=true&rank_icon=github&locale=pt-br" alt="Estatísticas do GitHub de João Marcelo" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jyagami99&layout=compact&hide_border=true&locale=pt-br" alt="Linguagens mais utilizadas" />
 </p>
-<br/>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-<br/>
 
-## <picture><img src = "https://github.com/0xAbdulKhalid/0xAbdulKhalid/raw/main/assets/mdImages/about_me.gif" width = 50px></picture> **Sobre mim**
+---
 
-<picture>
-  <img align="right" src="https://github.com/0xabdulkhalid/0xabdulkhalid/blob/main/assets/mdImages/programming.svg" width = 250px>
-</picture>
-<br/>
-<div align="left">
-  <p>- 😃 Me chamo <strong>João Marcelo</strong>.</p>
-  <p>- 📚 Sou graduando de <strong>Análise e Desenvolvimento de Sistemas</strong>.</p>
-  <p>- 🖥️ Engenheiro de Software formado pela <strong>Driven Education</strong>.</p>
-  <p>- 🧑🏽‍💻 Apaixonado por video-games, cinema e <strong>Star Wars</strong>.</p>
-  <p>- ⚛️ Procuro me aprofundar nos frameworks <strong>Angular</strong> e <strong>React</strong>.</p>
-</div>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-<br/>
-
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="25"> **Linguagens e Frameworks**
-
-![image](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![image](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![image](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![image](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![image](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![image](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)
-
-![image](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![image](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![image](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![image](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-![image](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white)
-![image](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![image](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-
-![image](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![image](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-
-![image](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white)
-
-![image](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
-
-![image](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
-![image](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
-
-
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-<br/>
-
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35"> **Minhas estátisticas do Github**
-
-<div>
-  <details>
-    <summary>:zap: My GitHub Stats</summary>
-    <a href="https://github.com/Jyagami99">
-      <img align="ceneter" src="https://github-readme-stats.vercel.app/api?username=Jyagami99&show_icons=true&locale=pt-BR&theme=dracula" />
-    </a>
-  </details>
-  <details>
-    <summary>:zap: My Wakatime Stats</summary>
-    <a href="https://github.com/Jyagami99">
-      <img align="center" src="https://github-readme-stats.vercel.app/api/wakatime?username=jyagami99&locale=pt-BR&theme=dracula" />
-    </a>
-  </details>
-  <details>
-    <summary>:zap: Most Used Languages</summary>
-    <a href="https://github.com/Jyagami99">
-      <img align="ceneter" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jyagami99&locale=pt-BR&layout=compact&theme=dracula" />
-    </a>
-  </details>
-</div>
+<p align="center">
+  <i>Obrigado por visitar meu perfil. Fique à vontade para explorar meus repositórios e entrar em contato!</i>
+</p>
