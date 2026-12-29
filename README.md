@@ -101,8 +101,8 @@ Aplicativo Android para gerenciamento de tarefas, com funcionalidades de criaç�
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Jyagami99&show_icons=true&hide_border=true&rank_icon=github&locale=pt-br" alt="Estatísticas do GitHub de João Marcelo" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jyagami99&layout=compact&hide_border=true&locale=pt-br" alt="Linguagens de programação mais utilizadas" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=Jyagami99&show_icons=true&hide_border=true&rank_icon=github&locale=pt-br" alt="Estatísticas do GitHub de João Marcelo" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Jyagami99&layout=compact&hide_border=true&locale=pt-br" alt="Linguagens de programação mais utilizadas" />
 
 </div>
 
@@ -180,8 +180,8 @@ An Android task management application featuring task creation, editing, listing
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Jyagami99&show_icons=true&hide_border=true&rank_icon=github&locale=en" alt="João Marcelo's GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jyagami99&layout=compact&hide_border=true&locale=en" alt="Most used programming languages" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=Jyagami99&show_icons=true&hide_border=true&rank_icon=github&locale=en" alt="João Marcelo's GitHub statistics" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Jyagami99&layout=compact&hide_border=true&locale=en" alt="Most used programming languages" />
 
 </div>
 
